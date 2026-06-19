@@ -4,7 +4,7 @@ public class Product {
     private double price;
     private int stock;
 
-    // Constructor por defecto
+
     public Product() {
         this.id = null;
         this.name = null;
@@ -12,7 +12,7 @@ public class Product {
         this.stock = 0;
     }
 
-    // Constructor parametrizado
+
     public Product(String id, String name, double price, int stock) {
         this.id = id;
         this.name = name;
@@ -20,7 +20,7 @@ public class Product {
         setStock(stock);
     }
 
-    // Getters
+
     public String getId() {
         return id;
     }
@@ -37,7 +37,7 @@ public class Product {
         return stock;
     }
 
-    // Setters
+
     public void setId(String id) {
         this.id = id;
     }
